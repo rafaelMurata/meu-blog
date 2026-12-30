@@ -17,7 +17,7 @@
     "next": "^15.2.0",
     "next-auth": "^4.24.5",
     "next-seo": "^6.6.0",
-    "postcss": "8.4.31",
+    "postcss": "8.5.10",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.45.4",
